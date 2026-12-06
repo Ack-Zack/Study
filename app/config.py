@@ -1,1 +1,2 @@
 print('TEXT')
+print('TEXT')
