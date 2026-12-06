@@ -1,2 +1,0 @@
-print('TEXT')
-print('TEXT')
