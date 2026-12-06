@@ -4,6 +4,8 @@ def hello(name):
 def bye(name):
     print(f'Пока {name}')
 
+print('hi')
+
 if __name__ == '__main__':
     hello('Akram')
     bye('Akram')
