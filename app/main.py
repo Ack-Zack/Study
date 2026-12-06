@@ -5,6 +5,7 @@ def bye(name):
     print(f'Пока {name}')
 
 print('hi')
+print('bye')
 
 if __name__ == '__main__':
     hello('Akram')
